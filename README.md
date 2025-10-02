@@ -39,7 +39,7 @@ The stock list is stored in a CSV file (symbols.csv) for easy customization.
 
 1️⃣ Clone the Repository
 
-git clone https://github.com/your-username/stock-price-tracker.git
+git clone https://github.com/manikanta2834/stock-price-tracker.git
 cd stock-price-tracker
 
 2️⃣ Install Requirements
